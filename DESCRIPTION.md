@@ -1,0 +1,1 @@
+Journet is an Android social networking prototype built with Kotlin, Jetpack Compose, and Python/Chaquopy, featuring a feed, communities, groups, messaging, search, notifications, and profile management.
