@@ -1,0 +1,18 @@
+# Build outputs and local environment
+.gradle/
+**/build/
+outputs/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Generated Chaquopy artifacts (Python source lives in main/python/)
+/python/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
