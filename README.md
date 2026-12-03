@@ -1,8 +1,8 @@
-# Journet
-
 <p align="center">
-  <img src="main/res/drawable/Journet.png" alt="Journet logo" width="180">
+  <img src="main/res/drawable/Journet.png" alt="Journet" width="520">
 </p>
+
+<h1 align="center">Journet</h1>
 
 **Journet** là ứng dụng mạng xã hội dành cho mobile, được xây dựng bằng Kotlin, Jetpack Compose và Python qua Chaquopy. Dự án mô phỏng trải nghiệm kết nối cộng đồng, chia sẻ bài viết, khám phá nội dung du lịch, trao đổi tin nhắn và quản lý hồ sơ cá nhân trong một giao diện Android thống nhất.
 
@@ -47,12 +47,11 @@
 - Xem và chỉnh sửa hồ sơ cá nhân.
 - Quản lý cài đặt chủ đề sáng/tối.
 - Theo dõi các mục đã lưu và hoạt động.
-- Quản lý thời gian sử dụng ứng dụng.
 - Truy cập thông báo, trợ giúp, giới thiệu và gửi góp ý.
 
 ## Kiến trúc kỹ thuật
 
-Journet áp dụng mô hình UI-ViewModel và sử dụng JavaScript Object Notation (JSON) làm định dạng trao đổi dữ liệu giữa Kotlin và Python.
+Journet áp dụng mô hình UI-ViewModel và sử dụng JSON làm định dạng trao đổi dữ liệu giữa Kotlin và Python.
 
 ```text
 Jetpack Compose UI
@@ -173,8 +172,6 @@ Chạy kiểm thử kết nối Android nếu thiết bị đã được kết n
 ```
 
 ## Hướng phát triển tiếp
-
-Các phần có thể được hoàn thiện để chuyển dự án thành sản phẩm thực tế:
 
 - Tích hợp REST API hoặc GraphQL.
 - Thay thế dữ liệu mẫu bằng PostgreSQL, Firebase hoặc backend riêng.
