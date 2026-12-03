@@ -1,0 +1,11 @@
+# GitHub language statistics
+/build/** linguist-generated=true linguist-vendored=true
+/outputs/** linguist-generated=true linguist-vendored=true
+/python/** linguist-generated=true linguist-vendored=true
+*.html linguist-vendored=true
+
+# Machine-generated or binary Gradle files
+*.iml linguist-vendored=true
+*.jar linguist-vendored=true
+*.so linguist-vendored=true
+*.imy linguist-vendored=true
