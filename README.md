@@ -1,7 +1,7 @@
 # Journet
 
 <p align="center">
-  <img src="main/res/drawable/journet_logo.png" alt="Journet logo" width="180">
+  <img src="main/res/drawable/Journet.png" alt="Journet logo" width="180">
 </p>
 
 **Journet** là ứng dụng mạng xã hội dành cho mobile, được xây dựng bằng Kotlin, Jetpack Compose và Python qua Chaquopy. Dự án mô phỏng trải nghiệm kết nối cộng đồng, chia sẻ bài viết, khám phá nội dung du lịch, trao đổi tin nhắn và quản lý hồ sơ cá nhân trong một giao diện Android thống nhất.
