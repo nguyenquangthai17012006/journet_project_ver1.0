@@ -1,0 +1,15 @@
+# Generated build output and report files
+/build/** linguist-generated=true linguist-vendored=true
+/outputs/** linguist-generated=true linguist-vendored=true
+
+# Generated Chaquopy artifacts and native libraries
+/python/** linguist-generated=true linguist-vendored=true
+
+# HTML configuration-cache reports and packaged generated content
+*.html linguist-generated=true linguist-vendored=true
+
+# Native and packaged binaries
+*.so linguist-vendored=true
+*.imy linguist-vendored=true
+*.jar linguist-vendored=true
+*.iml linguist-vendored=true
